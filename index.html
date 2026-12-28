@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laas-Geel Restaurant | Hargeisa</title>
+<meta name="description" content="Fresh, delicious meals in Hargeisa. View our menu and book a table.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">Laas-Geel <span>Restaurant</span></a>
+  <button class="toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#services">Services</a>
+    <a href="#chefs">Chefs</a>
+    <a href="#reservation">Reservation</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <video autoplay muted loop playsinline poster="images/hero.jpg">
+    <source src="videohero.mp4.mp4" type="video/mp4">
+  </video>
+  <div>
+    <p>Welcome to</p>
+    <h1>Laas-Geel Restaurant</h1>
+    <p>Delicious food, traditional flavours and a comfortable atmosphere.</p>
+    <a class="btn" href="#menu">Explore menu</a>
+    <a class="btn blue" href="#reservation">Book a table</a>
+  </div>
+</section>
+
+<section id="about"><div class="wrap">
+  <h2>Our Story</h2>
+  <p class="typing"><span id="typed">Created with a passion for good food.</span></p>
+  <div class="story">
+    <p>Laas-Geel Restaurant was created with a passion for delicious food, traditional flavours and a welcoming atmosphere.</p>
+    <p>Our goal is to bring people together through quality meals prepared with care by our professional chefs.</p>
+  </div>
+  <div class="grid two">
+    <article class="card"><span class="icon">🍽️</span><h3>Our Mission</h3><p>To serve fresh, delicious, high-quality meals and give every guest a warm welcome.</p></article>
+    <article class="card"><span class="icon">🎯</span><h3>Our Vision</h3><p>To be a trusted restaurant known for excellent food, quality service and a memorable experience.</p></article>
+  </div>
+</div></section>
+
+<section id="menu"><div class="wrap">
+  <h2>Our Menu</h2>
+  <p class="lead">Freshly prepared for you.</p>
+  <div class="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="main">Main dishes</button>
+    <button data-filter="burgers">Burgers</button>
+    <button data-filter="pasta">Pasta</button>
+  </div>
+  <div class="grid three">
+    <article class="card dish" data-category="pasta"><img src="fast.jpeg" alt="Chicken Pasta"><h3>Chicken Pasta</h3><p>Creamy pasta with tender chicken and fresh ingredients.</p><p class="price">$7.00</p><a href="#reservation">Reserve a table</a></article>
+    <article class="card dish" data-category="burgers"><img src="burger.png" alt="Laas-Geel Burger"><h3>Laas-Geel Burger</h3><p>Juicy beef burger with fresh vegetables and our special sauce.</p><p class="price">$6.00</p><a href="#reservation">Reserve a table</a></article>
+    <article class="card dish" data-category="main"><img src="chiken.jpeg" alt="Grilled Chicken"><h3>Grilled Chicken</h3><p>Tender chicken seasoned with traditional flavours.</p><p class="price">$8.00</p><a href="#reservation">Reserve a table</a></article>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <h2>Our Services</h2>
+  <p class="lead">Making your visit easy and enjoyable.</p>
+  <div class="grid four">
+    <article class="card"><span class="icon">🍽️</span><h3>Dine-in</h3><p>Comfortable, welcoming seating.</p></article>
+    <article class="card"><span class="icon">🛵</span><h3>Delivery</h3><p>Your favourite meals brought to you.</p></article>
+    <article class="card"><span class="icon">📦</span><h3>Takeaway</h3><p>Order and take it with you.</p></article>
+    <article class="card"><span class="icon">🎉</span><h3>Catering and Events</h3><p>Food for meetings and celebrations.</p></article>
+  </div>
+</div></section>
+
+<section id="chefs"><div class="wrap">
+  <h2>Meet Our Chefs</h2>
+  <p class="lead">Every meal is prepared with passion and care.</p>
+  <div class="grid two photos">
+    <img src="chefcook.jpg" alt="Chef holding fresh vegetables">
+    <img src="kitchen.jpg.jpg" alt="Chef at work">
+  </div>
+  <div class="table"><table>
+    <tr><th>Chef</th><th>Speciality</th><th>Experience</th></tr>
+    <tr><td>Chef Ahmed</td><td>Traditional meals</td><td>8 years</td></tr>
+    <tr><td>Chef Mohamed</td><td>Grilled meat</td><td>6 years</td></tr>
+    <tr><td>Chef Hassan</td><td>Fast food</td><td>5 years</td></tr>
+    <tr><td>Chef Yusuf</td><td>International cuisine</td><td>7 years</td></tr>
+  </table></div>
+</div></section>
+
+<section id="reservation"><div class="wrap">
+  <h2>Book Your Table</h2>
+  <p class="lead">The button opens your email app. Press send there to complete your request.</p>
+  <form>
+    <label>Full name<input name="Name" type="text" required></label>
+    <label>Phone number<input name="Phone" type="tel" required></label>
+    <label>Email<input name="Email" type="email"></label>
+    <label>Date<input name="Date" type="date" required></label>
+    <label>Time<input name="Time" type="time" required></label>
+    <label>Guests
+      <select name="Guests" required>
+        <option value="">Select</option>
+        <option>1</option><option>2</option><option>3</option>
+        <option>4</option><option>5</option><option>6+</option>
+      </select>
+    </label>
+    <label class="full">Special request<textarea name="Request" rows="4"></textarea></label>
+    <button class="btn full">Send request by email</button>
+  </form>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact Us</h2>
+  <p class="lead">We are here to help.</p>
+  <div class="grid three">
+    <article class="card"><span class="icon">📍</span><h3>Location</h3><p>Hargeisa, Somaliland</p></article>
+    <article class="card"><span class="icon">📞</span><h3>Phone</h3><p><a href="tel:+252636347328">+252 63 6347328</a><br><a href="tel:+252638124936">+252 63 8124936</a></p></article>
+    <article class="card"><span class="icon">✉️</span><h3>Email</h3><p><a href="mailto:laasgeelrestaurant@gmail.com">laasgeelrestaurant@gmail.com</a></p></article>
+  </div>
+  <h2>Project Team</h2>
+  <p class="lead">Designed and developed by two students.</p>
+    <div class="grid two team">
+    <article class="card">
+      <img src="suhiab2.jpeg" alt="Suhaib Mohamed Abdi">
+      <h3>Suhaib Mohamed Abdi</h3>
+      <p class="role">Full Stack Web Developer</p>
+      <p>He builds complete websites, from the design that visitors see to the logic that works behind the scenes.</p>
+    </article>
+    <article class="card">
+      <img src="mohamed.jpeg" alt="Mohamed Yousuf Hirsi">
+      <h3>Mohamed Yousuf Hirsi</h3>
+      <p class="role">Software Engineer</p>
+      <p>He focuses on planning, building and testing reliable software that solves real problems.</p>
+    </article>
+  </div>
+</div></section>
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <h3>Laas-Geel Restaurant</h3>
+      <p>Taste the traditional and enjoy delicious meals prepared with care.</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#services">Services</a>
+      <a href="#reservation">Reservation</a>
+    </div>
+    <div>
+      <h3>Get in Touch</h3>
+      <p>Hargeisa, Somaliland</p>
+      <a href="tel:+252636347328">+252 63 6347328</a>
+      <a href="tel:+252638124936">+252 63 8124936</a>
+      <a href="mailto:laasgeelrestaurant@gmail.com">laasgeelrestaurant@gmail.com</a>
+    </div>
+  </div>
+  <p class="copy">© 2026 Laas-Geel Restaurant. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+(function () {
+  const el = document.getElementById("typed");
+  const texts = [
+    "Created with a passion for good food.",
+    "Traditional flavours, served with care.",
+    "A warm welcome for every guest."
+  ];
+  let t = 0, i = 0, erasing = false;
+  function type() {
+    el.textContent = texts[t].slice(0, i);
+    let wait = erasing ? 40 : 80;
+    if (!erasing && i === texts[t].length) {
+      erasing = true;
+      wait = 1800;
+    } else if (erasing && i === 0) {
+      erasing = false;
+      t = (t + 1) % texts.length;
+      wait = 400;
+    } else {
+      i += erasing ? -1 : 1;
+    }
+    setTimeout(type, wait);
+  }
+  type();
+})();
+</script>
+</body>
+</html>
